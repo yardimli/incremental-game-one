@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "introduction": "A Foundation of Stone",
+    "text": "You realize the wooden planks of your first shelter are rotting in the damp soil. You discover a deposit of flat stones nearby and upgrade your foundation, making the house sturdy and dry.",
+    "requirements": {
+      "effort": 100,
+      "wood": 50
+    }
+  },
+  {
+    "index": 1,
+    "introduction": "Seeds of Tomorrow",
+    "text": "Foraging for berries takes too much time away from building. You clear a patch of fertile earth near your home and plant the seeds you've saved, creating your first sustainable farm.",
+    "requirements": {
+      "effort": 500,
+      "wood": 150
+    }
+  },
+  {
+    "index": 2,
+    "introduction": "The Cool Earth",
+    "text": "Meat from your traps is spoiling in the sun. You dig a deep cellar beneath your floorboards, using the cool earth to create a natural storage larder that keeps food fresh.",
+    "requirements": {
+      "effort": 1200,
+      "wood": 300,
+      "food": 100
+    }
+  },
+  {
+    "index": 3,
+    "introduction": "First Company",
+    "text": "A weary traveler, drawn by the smoke of your fire, stumbles into your clearing. You offer them food, and in return, they agree to stay and help you chop wood.",
+    "requirements": {
+      "effort": 2500,
+      "food": 300,
+      "buildings_constructed": 2
+    }
+  },
+  {
+    "index": 4,
+    "introduction": "The Copper Age",
+    "text": "The stone axe you crafted is heavy and chips easily. Digging near the riverbank, you unearth a vein of copper and manage to smelt your first durable metal tools.",
+    "requirements": {
+      "effort": 5000,
+      "wood": 1000,
+      "villagers": 1
+    }
+  }
+]

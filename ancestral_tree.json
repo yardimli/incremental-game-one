@@ -1,0 +1,29 @@
+[
+  {
+    "id": "genetic_memory",
+    "name": "Genetic Memory",
+    "description": "Start the next game with a basic Axe and Sword.",
+    "max_level": 1,
+    "wisdom_cost": 10,
+    "cost_multiplier": 1,
+    "effect": { "target": "starting_gear", "type": "unlock", "value": ["axe", "sword"] }
+  },
+  {
+    "id": "legendary_leader",
+    "name": "Legendary Leader",
+    "description": "Villagers find your settlement faster.",
+    "max_level": 5,
+    "wisdom_cost": 5,
+    "cost_multiplier": 1.5,
+    "effect": { "target": "villager_spawn_rate", "type": "multiplier", "value_per_level": 0.20 }
+  },
+  {
+    "id": "oral_tradition",
+    "name": "Oral Tradition",
+    "description": "Story text writes itself faster, reducing Effort required for next story beat.",
+    "max_level": 10,
+    "wisdom_cost": 2,
+    "cost_multiplier": 1.2,
+    "effect": { "target": "story_effort_req", "type": "reduction", "value_per_level": 0.05 }
+  }
+]

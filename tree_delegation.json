@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rhythmic_routine",
+    "name": "Rhythmic Routine",
+    "description": "Increases the base speed and output of all auto-clickers.",
+    "max_level": 50,
+    "base_cost": { "effort": 300 },
+    "cost_multiplier": 1.2,
+    "effect": { "target": "base_idle", "type": "multiplier", "value_per_level": 0.05 }
+  },
+  {
+    "id": "endurance",
+    "name": "Endurance",
+    "description": "Increases the maximum time the game will auto-play while the app is closed.",
+    "max_level": 10,
+    "base_cost": { "effort": 1000 },
+    "cost_multiplier": 1.5,
+    "effect": { "target": "offline_limit_hours", "type": "flat", "value_per_level": 2 }
+  },
+  {
+    "id": "background_epiphanies",
+    "name": "Background Epiphanies",
+    "description": "While idle, there is a chance to automatically discover hidden resource caches.",
+    "max_level": 15,
+    "base_cost": { "effort": 4000, "food": 50 },
+    "cost_multiplier": 1.6,
+    "effect": { "target": "idle_resource_drop_rate", "type": "percentage", "value_per_level": 0.02 }
+  },
+  {
+    "id": "idle_synergy",
+    "name": "Idle Synergy",
+    "description": "Your total number of auto-clickers provides a passive multiplier to your manual click power.",
+    "max_level": 10,
+    "base_cost": { "effort": 10000 },
+    "cost_multiplier": 1.8,
+    "effect": { "target": "idle_to_click_conversion", "type": "multiplier", "value_per_level": 0.01 }
+  },
+  {
+    "id": "self_sustaining",
+    "name": "Self-Sustaining",
+    "description": "Idle production continues at a high efficiency even when you switch to the opposite path (Build/Fight).",
+    "max_level": 5,
+    "base_cost": { "effort": 50000 },
+    "cost_multiplier": 3.0,
+    "effect": { "target": "off_path_efficiency", "type": "percentage", "value_per_level": 0.15 }
+  }
+]

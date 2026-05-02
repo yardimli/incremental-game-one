@@ -1,0 +1,50 @@
+[
+  {
+    "index": 0,
+    "introduction": "Sharpened Steel",
+    "text": "The edge of your sword is dull from striking bone and wood. You find a smooth, abrasive river rock and spend the evening grinding a new, deadly edge into the steel.",
+    "requirements": {
+      "effort": 100,
+      "enemies_defeated": 1
+    }
+  },
+  {
+    "index": 1,
+    "introduction": "Warmth in the Dark",
+    "text": "The nights in the forest are freezing and drain your energy. You skin the wolf you defeated, curing its pelt over the fire to craft a warm, protective leather cloak.",
+    "requirements": {
+      "effort": 500,
+      "pelts": 1,
+      "meat": 5
+    }
+  },
+  {
+    "index": 2,
+    "introduction": "The Boar's Charge",
+    "text": "You track a massive boar to a muddy ravine, but it charges you. You sidestep and strike a critical blow, harvesting enough heavy meat to sustain your travels for days.",
+    "requirements": {
+      "effort": 1200,
+      "enemies_defeated": 5
+    }
+  },
+  {
+    "index": 3,
+    "introduction": "A Loyal Friend",
+    "text": "A feral dog corners you against a cliff face, but it looks more starved than angry. You toss it a piece of your boar meat, earning its trust and gaining your first loyal companion.",
+    "requirements": {
+      "effort": 2500,
+      "meat": 50,
+      "skills_unlocked": { "beastmaster": 1 }
+    }
+  },
+  {
+    "index": 4,
+    "introduction": "Relics of the Past",
+    "text": "You discover the ruins of an old stone watchtower overgrown with vines. Inside, you find a rusted but perfectly balanced iron broadsword, vastly upgrading your combat power.",
+    "requirements": {
+      "effort": 5000,
+      "enemies_defeated": 15,
+      "companions": 1
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "heavy_hands",
+    "name": "Heavy Hands",
+    "description": "Increases base Effort generated per click.",
+    "max_level": 50,
+    "base_cost": { "effort": 100 },
+    "cost_multiplier": 1.15,
+    "effect": { "target": "base_click", "type": "flat", "value_per_level": 1 }
+  },
+  {
+    "id": "momentum",
+    "name": "Momentum",
+    "description": "Consecutive clicks within 1 second build a combo multiplier.",
+    "max_level": 10,
+    "base_cost": { "effort": 500 },
+    "cost_multiplier": 1.4,
+    "effect": { "target": "click_combo_cap", "type": "flat", "value_per_level": 0.5 }
+  },
+  {
+    "id": "critical_strike",
+    "name": "Critical Strike",
+    "description": "Grants a chance for a single click to generate 10x Effort.",
+    "max_level": 20,
+    "base_cost": { "effort": 1500, "meat": 10, "wood": 10 },
+    "cost_multiplier": 1.5,
+    "effect": { "target": "crit_chance", "type": "percentage", "value_per_level": 0.01 }
+  },
+  {
+    "id": "leading_by_example",
+    "name": "Leading by Example",
+    "description": "Every 10 manual clicks temporarily boosts all auto-clicker speed by 50%.",
+    "max_level": 5,
+    "base_cost": { "effort": 5000 },
+    "cost_multiplier": 2.0,
+    "effect": { "target": "active_idle_buff_duration", "type": "flat", "value_per_level": 2 }
+  },
+  {
+    "id": "storytellers_zeal",
+    "name": "Storyteller's Zeal",
+    "description": "Manual clicks have a chance to instantly reduce the Effort required for the next story beat.",
+    "max_level": 10,
+    "base_cost": { "effort": 25000 },
+    "cost_multiplier": 2.5,
+    "effect": { "target": "story_skip_chance", "type": "percentage", "value_per_level": 0.005 }
+  }
+]

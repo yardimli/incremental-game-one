@@ -1,0 +1,58 @@
+{
+  "current_node": "awakening",
+  "nodes": {
+    "awakening": {
+      "introduction": "The Awakening",
+      "text": "You wake up in a forest. You hear sounds of animals all around you, except for one path that leads towards a place with unnatural lights.",
+      "choices": [
+        {
+          "label": "Follow the lights.",
+          "next_node": "path_build",
+          "rewards": { "active_path": "build", "unlocks": "settlement_tree" }
+        },
+        {
+          "label": "Move into the dark forest.",
+          "next_node": "path_fight",
+          "rewards": { "active_path": "fight", "unlocks": "wilderness_tree" }
+        }
+      ]
+    },
+    "path_build": {
+      "introduction": "The Clearing",
+      "text": "You follow the lights and enter a clearing. There is an axe on the ground. It starts to rain. You need lodging. You decide to use the axe to cut down some trees, make planks, and build a house. You feel hunger, but there are fruit trees around to fill your stomach. How do you approach your new life?",
+      "choices": [
+        {
+          "label": "Work furiously. I will build this with my own two hands.",
+          "next_node": "start_game",
+          "rewards": { "unlocks": "focus_tree", "bonus_stats": { "base_click": 2.0 } }
+        },
+        {
+          "label": "Pace myself. Set up traps and let the camp work for me.",
+          "next_node": "start_game",
+          "rewards": { "unlocks": "delegation_tree", "bonus_stats": { "base_idle": 2.0 } }
+        }
+      ]
+    },
+    "path_fight": {
+      "introduction": "The Deep Woods",
+      "text": "The lights are too strange. You decide to explore the surroundings, avoiding the animal sounds. You come across a sword lying on the ground. You pick it up, feel braver, and continue. A wolf attacks you! You hit back, wounded, but defeat it. You harvest the wolf, set up a fire, and eat. You are attacked again, but this time you run away. How will you survive?",
+      "choices": [
+        {
+          "label": "Strike first. I will actively hunt everything in my path.",
+          "next_node": "start_game",
+          "rewards": { "unlocks": "focus_tree", "bonus_stats": { "base_click": 2.0 } }
+        },
+        {
+          "label": "Observe and adapt. I will learn their patterns and tame them.",
+          "next_node": "start_game",
+          "rewards": { "unlocks": "delegation_tree", "bonus_stats": { "base_idle": 2.0 } }
+        }
+      ]
+    },
+    "start_game": {
+      "introduction": "A New Beginning",
+      "text": "Your path is set. The story of your survival begins now.",
+      "choices": []
+    }
+  }
+}

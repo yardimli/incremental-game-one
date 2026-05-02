@@ -1,0 +1,55 @@
+{
+  "focus_tree": [
+    {
+      "id": "heavy_hands",
+      "name": "Heavy Hands",
+      "description": "Increases base Effort generated per click.",
+      "max_level": 50,
+      "base_cost": { "effort": 100 },
+      "cost_multiplier": 1.15,
+      "effect": { "target": "base_click", "type": "flat", "value_per_level": 1 }
+    },
+    {
+      "id": "critical_strike",
+      "name": "Critical Strike",
+      "description": "Chance to generate 10x Effort on a single click.",
+      "max_level": 10,
+      "base_cost": { "effort": 500, "meat": 10 },
+      "cost_multiplier": 1.5,
+      "effect": { "target": "crit_chance", "type": "percentage", "value_per_level": 0.01 }
+    }
+  ],
+  "delegation_tree": [
+    {
+      "id": "rhythmic_routine",
+      "name": "Rhythmic Routine",
+      "description": "Increases the base speed of all auto-clickers.",
+      "max_level": 25,
+      "base_cost": { "effort": 300 },
+      "cost_multiplier": 1.2,
+      "effect": { "target": "base_idle", "type": "multiplier", "value_per_level": 0.05 }
+    }
+  ],
+  "settlement_tree": [
+    {
+      "id": "architecture",
+      "name": "Architecture",
+      "description": "Reduces the wood cost of buildings.",
+      "max_level": 10,
+      "base_cost": { "wood": 50 },
+      "cost_multiplier": 1.3,
+      "effect": { "target": "building_cost", "type": "reduction", "value_per_level": 0.05 }
+    }
+  ],
+  "wilderness_tree": [
+    {
+      "id": "beastmaster",
+      "name": "Beastmaster",
+      "description": "Increases the chance to tame a defeated animal.",
+      "max_level": 5,
+      "base_cost": { "pelts": 5, "meat": 20 },
+      "cost_multiplier": 2.0,
+      "effect": { "target": "tame_chance", "type": "percentage", "value_per_level": 0.05 }
+    }
+  ]
+}

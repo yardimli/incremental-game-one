@@ -1,0 +1,42 @@
+[
+  {
+    "id": "feral_dog",
+    "name": "Feral Dog",
+    "description": "A loyal scavenger. Generates base Effort passively while on the Fight path.",
+    "tame_requirements": { "effort": 1000, "meat": 20 },
+    "cost_multiplier": 1.20,
+    "effect": { "target": "base_idle", "type": "flat", "value_per_companion": 5 }
+  },
+  {
+    "id": "timber_wolf",
+    "name": "Timber Wolf",
+    "description": "A fierce pack hunter. Increases your Critical Strike chance and passively generates Pelts.",
+    "tame_requirements": { "effort": 3000, "meat": 100, "skills_unlocked": { "beastmaster": 1 } },
+    "cost_multiplier": 1.30,
+    "effect": { "target": "crit_chance", "type": "flat", "value_per_companion": 0.01 }
+  },
+  {
+    "id": "mountain_lynx",
+    "name": "Mountain Lynx",
+    "description": "A stealthy predator. Significantly boosts the drop rate of Meat and Pelts from defeated enemies.",
+    "tame_requirements": { "effort": 7500, "meat": 300, "pelts": 20, "skills_unlocked": { "beastmaster": 3 } },
+    "cost_multiplier": 1.40,
+    "effect": { "target": "combat_drop_rate", "type": "multiplier", "value_per_companion": 0.15 }
+  },
+  {
+    "id": "cave_bear",
+    "name": "Cave Bear",
+    "description": "A massive, hulking beast. Provides a huge multiplier to your manual clicking power.",
+    "tame_requirements": { "effort": 15000, "meat": 1000, "pelts": 100, "skills_unlocked": { "alpha_presence": 1 } },
+    "cost_multiplier": 1.60,
+    "effect": { "target": "base_click", "type": "multiplier", "value_per_companion": 0.25 }
+  },
+  {
+    "id": "sabertooth_tiger",
+    "name": "Sabertooth Tiger",
+    "description": "The apex predator. Grants a massive global multiplier to all Wilderness activities.",
+    "tame_requirements": { "effort": 50000, "meat": 5000, "pelts": 500, "skills_unlocked": { "alpha_presence": 5 } },
+    "cost_multiplier": 2.00,
+    "effect": { "target": "wilderness_global_multiplier", "type": "multiplier", "value_per_companion": 0.50 }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "architecture",
+    "name": "Architecture",
+    "description": "Reduces the wood and effort cost of constructing new buildings.",
+    "max_level": 20,
+    "base_cost": { "wood": 50 },
+    "cost_multiplier": 1.3,
+    "effect": { "target": "building_cost", "type": "reduction", "value_per_level": 0.02 }
+  },
+  {
+    "id": "beacon_of_hope",
+    "name": "Beacon of Hope",
+    "description": "Increases the rate at which wandering survivors (Villagers) join your settlement.",
+    "max_level": 15,
+    "base_cost": { "food": 100, "wood": 100 },
+    "cost_multiplier": 1.4,
+    "effect": { "target": "villager_spawn_rate", "type": "multiplier", "value_per_level": 0.10 }
+  },
+  {
+    "id": "division_of_labor",
+    "name": "Division of Labor",
+    "description": "Villagers become specialized, doubling their base resource generation.",
+    "max_level": 10,
+    "base_cost": { "effort": 5000, "food": 500 },
+    "cost_multiplier": 1.7,
+    "effect": { "target": "villager_efficiency", "type": "multiplier", "value_per_level": 0.20 }
+  },
+  {
+    "id": "fortification",
+    "name": "Fortification",
+    "description": "Protects your village from animal raids, preventing resource loss while you are on the Fight path.",
+    "max_level": 5,
+    "base_cost": { "wood": 2500, "effort": 10000 },
+    "cost_multiplier": 2.5,
+    "effect": { "target": "raid_defense", "type": "percentage", "value_per_level": 0.20 }
+  },
+  {
+    "id": "industrialization",
+    "name": "Industrialization",
+    "description": "Every building constructed adds a compounding multiplier to all Settlement resource generation.",
+    "max_level": 10,
+    "base_cost": { "wood": 10000, "food": 10000 },
+    "cost_multiplier": 3.0,
+    "effect": { "target": "building_synergy_multiplier", "type": "multiplier", "value_per_level": 0.05 }
+  }
+]

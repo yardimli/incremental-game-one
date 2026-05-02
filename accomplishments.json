@@ -1,0 +1,26 @@
+[
+  {
+    "id": "first_roof",
+    "name": "First Roof",
+    "description": "Build your first house.",
+    "requirements": { "buildings_constructed": 1 },
+    "reward": { "target": "wood_generation", "type": "multiplier", "value": 1.10 },
+    "is_unlocked": true
+  },
+  {
+    "id": "carpal_tunnel",
+    "name": "Carpal Tunnel",
+    "description": "Click 50,000 times.",
+    "requirements": { "total_clicks": 50000 },
+    "reward": { "target": "crit_chance", "type": "flat", "value": 0.05 },
+    "is_unlocked": false
+  },
+  {
+    "id": "dr_dolittle",
+    "name": "Dr. Dolittle",
+    "description": "Tame 10 Companions.",
+    "requirements": { "animals_tamed": 10 },
+    "reward": { "target": "companion_idle_rate", "type": "multiplier", "value": 1.20 },
+    "is_unlocked": false
+  }
+]
